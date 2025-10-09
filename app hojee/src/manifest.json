@@ -1,6 +1,6 @@
 {
-    "name": "App Saudaçao",
-    "short_name": "Saudaçao",
+    "name": "App Mais Baratp",
+    "short_name": "Barato",
     "start_url": "index.html",
     "display": "standalone", 
     "background_color": "#ffffff",
@@ -18,5 +18,6 @@
         "type": "image/png"
     }
     ]
+
 
 }
